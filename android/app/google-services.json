@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "928112640206",
+    "project_id": "penggarisbesi",
+    "storage_bucket": "penggarisbesi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928112640206:android:22e96d2bc554c757f2d09f",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmnomjb6eblFcIGTiwkN_JVMaj780chhM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
